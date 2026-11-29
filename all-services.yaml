@@ -19,6 +19,7 @@ services:
   apigatewayv2:
   apiportal:
   appconfig:
+  appconfigcloudextension:
   appconfigdata:
   appfabric:
   appflow:
@@ -29,6 +30,7 @@ services:
   applicationinsights:
   applicationsignals:
   appmesh:
+  appmonetization:
   apprunner:
   appstream:
   appsync:
@@ -41,6 +43,7 @@ services:
   autoscalingplans:
   b2bi:
   backup:
+  backupexternal:
   backupgateway:
   backupsearch:
   batch:
@@ -72,6 +75,7 @@ services:
   cloud9:
   cloudcontrol:
   clouddirectory:
+  cloudextensions:
   cloudformation:
   cloudfront:
   cloudfrontkeyvaluestore:
@@ -119,6 +123,8 @@ services:
   costandusagereportservice:
   costexplorer:
   costoptimizationhub:
+  credentialbroker:
+  credentialbrokercontrol:
   customerprofiles:
   databasemigrationservice:
   databrew:
