@@ -13,6 +13,7 @@ services:
   amp:
   amplify:
   amplifybackend:
+  amplifygen3:
   amplifyuibuilder:
   apigateway:
   apigatewaymanagementapi:
@@ -37,6 +38,7 @@ services:
   arcregionswitch:
   arczonalshift:
   artifact:
+  assurance:
   athena:
   auditmanager:
   autoscaling:
@@ -117,6 +119,7 @@ services:
   connecthealth:
   connectparticipant:
   connectscheduling:
+  context:
   continuum:
   controlcatalog:
   controltower:
