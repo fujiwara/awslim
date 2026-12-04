@@ -311,6 +311,7 @@ services:
   osis:
   outposts:
   partnercentralaccount:
+  partnercentralanalytics:
   partnercentralbenefits:
   partnercentralchannel:
   partnercentralmarketing:
