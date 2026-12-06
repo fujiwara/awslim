@@ -56,7 +56,7 @@ The generator template lives in `cmd/awslim-gen/main.go` (`serviceTemplateStr`).
 
 ### Generated Code Pattern
 
-Each wrapper (e.g. `s3_ListObjectsV2`) creates the client with `NewFromConfig(p.awsCfg, func(o *s3.Options) { p.ApplyClientOptions(o) })`, unmarshals the input JSON (strict by default), validates streams, honors dry-run, and calls the SDK method. The generator detects `io.Reader` input fields (`-i`), `*Length` fields (auto content-length), and `io.ReadCloser` output fields (`-o`) by reflection.
+Each generated file imports its SDK package under the alias `service`, so that a service name cannot collide with another import (the `context` service did). Each wrapper (e.g. `s3_ListObjectsV2`) creates the client with `service.NewFromConfig(p.awsCfg, func(o *service.Options) { p.ApplyClientOptions(o) })`, unmarshals the input JSON (strict by default), validates streams, honors dry-run, and calls the SDK method. The generator detects `io.Reader` input fields (`-i`), `*Length` fields (auto content-length), and `io.ReadCloser` output fields (`-o`) by reflection.
 
 ### Dispatch Flow
 
