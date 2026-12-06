@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.9.2](https://github.com/fujiwara/awslim/compare/v0.9.1...v0.9.2) - 2026-12-06
+
+### Other Changes
+- Fix the build of the context service by @fujiwara in https://github.com/fujiwara/awslim/pull/267
+
 ## [v0.9.1](https://github.com/fujiwara/awslim/compare/v0.9.0...v0.9.1) - 2026-12-06
 
 ### ☁️ AWS Service Updates
