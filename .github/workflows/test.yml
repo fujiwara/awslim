@@ -31,3 +31,10 @@ jobs:
         run: |
           go generate ./cmd/awslim-gen .
           go build -o awslim ./cmd/awslim/main.go
+
+      - name: Build a service named like a standard package
+        run: |
+          go generate ./cmd/awslim-gen .
+          go build -o awslim ./cmd/awslim/main.go
+        env:
+          AWSLIM_GEN: context,sts
