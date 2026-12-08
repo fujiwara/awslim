@@ -418,6 +418,7 @@ services:
   sso:
   ssoadmin:
   ssooidc:
+  startups:
   storagegateway:
   sts:
   supplychain:
