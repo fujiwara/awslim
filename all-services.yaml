@@ -91,6 +91,8 @@ services:
   cloudwatchevents:
   cloudwatchlogs:
   cloudwatchomni:
+  coda:
+  codaaccess:
   codeartifact:
   codebuild:
   codecatalyst:
