@@ -238,6 +238,7 @@ services:
   kinesisvideomedia:
   kinesisvideosignaling:
   kinesisvideowebrtcstorage:
+  kiroadmin:
   kms:
   lakeformation:
   lambda:
@@ -254,7 +255,6 @@ services:
   licensemanagerusersubscriptions:
   lightsail:
   location:
-  lookoutequipment:
   m2:
   machinelearning:
   macie2:
@@ -337,7 +337,6 @@ services:
   polly:
   pricing:
   pricingplanmanager:
-  proton:
   qapps:
   qbusiness:
   qconnect:
