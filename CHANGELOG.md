@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.9.3](https://github.com/fujiwara/awslim/compare/v0.9.2...v0.9.3) - 2026-12-29
+
+### ☁️ AWS Service Updates
+- Add startups to all-services.yaml by @github-actions[bot] in https://github.com/fujiwara/awslim/pull/269
+- Add coda, codaaccess to all-services.yaml by @github-actions[bot] in https://github.com/fujiwara/awslim/pull/272
+- Add kiroadmin; Remove lookoutequipment, proton in all-services.yaml by @github-actions[bot] in https://github.com/fujiwara/awslim/pull/273
+### Other Changes
+- Build added services before creating the all-services PR by @fujiwara in https://github.com/fujiwara/awslim/pull/271
+
 ## [v0.9.2](https://github.com/fujiwara/awslim/compare/v0.9.1...v0.9.2) - 2026-12-06
 
 ### Other Changes
